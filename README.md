@@ -1,6 +1,17 @@
 # Nave
 
-Projeto publicado no [GitHub Pages](https://luizsb.github.io/Nave/).
+Projeto no repositório [Luizsb/Nave](https://github.com/Luizsb/Nave).
+
+## Publicar no GitHub Pages
+
+1. No repositório, vá em **Settings** → **Pages**.
+2. Em **Build and deployment**:
+   - **Source**: Deploy from a branch
+   - **Branch**: `master` (ou `main`)
+   - **Folder**: `/ (root)`
+3. Clique em **Save**.
+
+Em alguns minutos o site ficará disponível em: **https://luizsb.github.io/Nave/**
 
 ## Como rodar localmente
 
